@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turn-On-x402 - we make your API earn from AI agents</title>
+<meta name="description" content="Done-for-you x402 monetization setup. Your API or content starts charging AI agents per request in USDC, live within 2 business days. Fixed price, no crypto knowledge needed.">
+<style>
+  :root {
+    --bg: #fbfaf7; --panel: #ffffff; --ink: #23201a; --soft: #6d6558;
+    --line: #e6e0d4; --accent: #b4530a; --accent-soft: #fbeadb; --mono: ui-monospace, Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: system-ui, "Segoe UI", sans-serif; line-height: 1.6; }
+  .wrap { max-width: 700px; margin: 0 auto; padding: 4rem 1.25rem 5rem; }
+  .eyebrow { font-family: var(--mono); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); margin: 0 0 1rem; }
+  h1 { font-size: clamp(1.8rem, 5vw, 2.5rem); line-height: 1.15; margin: 0 0 1rem; letter-spacing: -.01em; }
+  .lede { font-size: 1.1rem; color: var(--soft); margin: 0 0 1.5rem; max-width: 58ch; }
+  .lede strong { color: var(--ink); }
+  h2 { font-size: 1.25rem; margin: 2.8rem 0 .9rem; }
+  ol.steps { padding-left: 1.3rem; margin: 0; }
+  ol.steps li { margin: .55rem 0; padding-left: .3rem; }
+  ol.steps b { color: var(--ink); }
+  .fact { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 1.5rem 0 0; }
+  @media (max-width: 560px) { .fact { grid-template-columns: 1fr; } }
+  .fact div { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: .9rem 1rem; }
+  .fact .n { font-family: var(--mono); font-weight: 700; font-size: 1.25rem; color: var(--accent); }
+  .fact .l { font-size: .82rem; color: var(--soft); }
+  .plans { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 1.2rem; }
+  @media (max-width: 640px) { .plans { grid-template-columns: 1fr; } }
+  .plan { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 1.4rem; display: flex; flex-direction: column; }
+  .plan h3 { margin: 0 0 .2rem; font-size: 1.05rem; }
+  .plan .amount { font-family: var(--mono); font-size: 1.9rem; font-weight: 700; margin: .3rem 0 .8rem; }
+  .plan .amount small { font-size: .95rem; font-weight: 400; color: var(--soft); }
+  .plan ul { margin: 0 0 1.2rem; padding-left: 1.1rem; color: var(--soft); font-size: .9rem; }
+  .plan ul li { margin: .3rem 0; }
+  .buy { display: block; text-align: center; text-decoration: none; background: var(--accent); color: #fff; font-weight: 700; padding: .75rem 1rem; border-radius: 8px; margin-top: auto; }
+  .buy:hover { filter: brightness(1.08); }
+  .buy.ghost { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
+  .proof { background: var(--accent-soft); border-left: 3px solid var(--accent); border-radius: 0 10px 10px 0; padding: 1rem 1.2rem; font-size: .95rem; }
+  .proof a { color: var(--accent); }
+  .qa { margin: 1rem 0 0; }
+  .qa dt { font-weight: 650; margin-top: 1rem; }
+  .qa dd { margin: .25rem 0 0; color: var(--soft); }
+  .note { color: var(--soft); font-size: .88rem; }
+  a { color: var(--accent); }
+  .foot { margin-top: 4rem; padding-top: 1.2rem; border-top: 1px solid var(--line); color: var(--soft); font-size: .85rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="eyebrow">Turn-On-x402 · a Practical Systems service</p>
+  <h1>AI agents want your data. We make them pay for it.</h1>
+  <p class="lede">Cloudflare's Monetization Gateway and the x402 protocol let any API or content site charge AI agents per request, settled instantly in USDC. If you'd rather not spend two weeks learning payment protocols, facilitators, and wallet plumbing: <strong>we set the whole thing up for a fixed price, and you're earning within 2 business days.</strong></p>
+
+  <div class="fact">
+    <div><div class="n">$750</div><div class="l">fixed price, one property</div></div>
+    <div><div class="n">2 days</div><div class="l">from access to live and listed</div></div>
+    <div><div class="n">100%</div><div class="l">of revenue goes to your wallet</div></div>
+  </div>
+
+  <h2>What we do</h2>
+  <ol class="steps">
+    <li><b>Audit your surface.</b> We look at your API or content and tell you what's worth gating and what should stay free for discovery.</li>
+    <li><b>Set pricing.</b> Per-call prices based on what comparable endpoints charge, not guesswork.</li>
+    <li><b>Wire the payments.</b> Cloudflare Monetization Gateway rules if you're on Cloudflare, or x402 middleware in front of your API if you're not. Real mainnet settlement via Coinbase's facilitator, straight to your wallet. We never touch your funds.</li>
+    <li><b>Make you discoverable.</b> OpenAPI payment metadata and registration on x402scan, where agents actually find paid endpoints. This step is where most DIY setups silently fail.</li>
+    <li><b>Prove it works.</b> You get a smoke-tested handoff: the live 402 challenge, the listing, and a plain-English runbook of what we set up and how to change prices later.</li>
+  </ol>
+
+  <h2>Proof we've done it</h2>
+  <p class="proof">We run this stack on our own products. The <a href="https://sales-intel-api-production-c525.up.railway.app">Sales Intel API</a> is live on Base mainnet charging $0.25 per call and listed on <a href="https://www.x402scan.com/resources">x402scan</a>. We also sell the <a href="https://ucsandman.github.io/x402-kit-site/">x402 MCP Kit</a>, the template developers use to do this themselves.</p>
+
+  <h2>Pricing</h2>
+  <div class="plans">
+    <div class="plan">
+      <h3>Endpoint Setup</h3>
+      <div class="amount">$750</div>
+      <ul>
+        <li>One API or content property, up to 5 endpoints</li>
+        <li>Everything in "What we do" above</li>
+        <li>Live within 2 business days of access</li>
+        <li>Larger scopes quoted by email</li>
+      </ul>
+      <a class="buy" href="https://buy.stripe.com/cNi28r86bfFO5Hc3mzew805">Book setup</a>
+    </div>
+    <div class="plan">
+      <h3>Managed Monetization</h3>
+      <div class="amount">$199<small>/mo</small></div>
+      <ul>
+        <li>Pricing tuning as the market moves</li>
+        <li>Settlement + listing monitoring</li>
+        <li>Monthly revenue summary</li>
+        <li>Cancel anytime</li>
+      </ul>
+      <a class="buy ghost" href="https://buy.stripe.com/dRm00j9af9hq6Lge1dew806">Add management</a>
+    </div>
+  </div>
+  <p class="note">Not sure it fits your property? Email <a href="mailto:wes@dashclaw.io">wes@dashclaw.io</a> with a link to what you'd monetize and you'll get a straight answer, including "this isn't worth gating yet" when that's the truth.</p>
+
+  <h2>Common questions</h2>
+  <dl class="qa">
+    <dt>Do I need to understand crypto?</dt>
+    <dd>No. You need a wallet address, which takes five minutes to set up, and we'll walk you through it. Revenue arrives as USDC, a dollar-pegged stablecoin you can cash out through Coinbase.</dd>
+    <dt>Do you hold my money?</dt>
+    <dd>Never. Payments settle wallet-to-wallet through the payment facilitator. We configure; we can't touch funds.</dd>
+    <dt>What if I'm on the Cloudflare waitlist?</dt>
+    <dd>We set you up with x402 middleware now so you're earning immediately, and the pricing rules migrate to Cloudflare's gateway when your access arrives.</dd>
+    <dt>Who's actually paying?</dt>
+    <dd>AI agents and the companies running them: research agents, sales tools, data pipelines. The market is early. That's exactly why being listed and priced now matters.</dd>
+  </dl>
+
+  <div class="foot">Turn-On-x402 is run by Practical Systems · wes@dashclaw.io · We sell what we run in production.</div>
+</div>
+</body>
+</html>
